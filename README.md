@@ -1,90 +1,12 @@
 <div align="center">
 
-# Thiago Arouche — Rabelo
-
-**Analista de Suporte N2 · ITSM • ServiceNow • ITIL v4 · Fortaleza, CE — Brasil**
+![Thiago Arouche — painel](painel-github-ascii.png)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Thiago%20Arouche-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/thiago-arouche-rab%C3%AAlo-72b531117/)
 [![GitHub](https://img.shields.io/badge/GitHub-nesk4w-181717?style=flat&logo=github)](https://github.com/nesk4w)
 [![Amparo](https://img.shields.io/badge/Amparo-PWA-FF6B6B?style=flat)](https://amparo-pwa.vercel.app)
 
 </div>
-
-<table>
-<tr>
-<td valign="top">
-
-<pre>
-
-
-
-                                    ..
-                                      :
-                                       .
-                                        .
-              .....                      .
-           .::..:::--::...
-           .:::-=--::::::---:::::         .
-         .....:-=-...:-------:::::.        :
-        . .   -=-:. ::.:-----:::::::      .:
-       -. .  :-=-:..::....:---::..:::.    .::
-       : ...:----=-::::-------:::..::::-::::-
-      -...:-===---:--=======---:::.---++==-:-
-      :.:. .:.::-==--=+++===--:::::=-::=-=----
-      ...  .. ..::-::-===----:....-::::-------
-          ...:::::  .:==-:::..   .--=--:------
-           .::--:-:  .--. ..      --::.:------
-             ..:==-. ..           -::::-------
-             .::::               :::.:--------
-                                :--:....:-----
-                              .-==-.     :----
-                             :====:.      :-::
-                          .:-+++=-.      .::::
-      . .            ...:--=++++-.      ::  ::
-                 .::----=======:      :-.
-                ..:-======++=:      :-:
-                ..:-======-.       .:.
-                 :::----:.       ::
-         ..      .---:..       .:.
-         .                   :-.
-                           .-:
-                           .
-
-
-                         ...:::.
-                       .+=-=---=+:
-                       +-   .-  :++-
-                      -* -*+%*..  *+
-                      +- :%@@#+:.+*
-                      += =--%- .++
-                      :#.   .:=*
-                        *::=
-</pre>
-
-</td>
-<td valign="top">
-
-**thiago@arosh**
-
-- **User:** Thiago Arouche
-- **OS:** Linux Mint + Windows
-- **Host:** Support • Design • Art
-- **Kernel:** ITSM • ServiceNow • ITIL v4
-- **Uptime:** 14 years, still learning
-- **Location:** Fortaleza, CE — Brazil
-- **Shell:** PowerShell / Bash
-- **Editor:** VS Code • Figma
-- **Languages.Code:** HTML, CSS, JS/TS, Python
-- **Languages.Data:** SQL, JSON, YAML
-- **Network:** Active Directory, TCP/IP
-- **Monitoring:** ServiceNow • Jira
-- **Stack:** React, Vite, Tailwind
-- **Data.Infra:** GitHub Pages, Vercel
-- **Building:** Amparo • vigilancia-celular
-
-</td>
-</tr>
-</table>
 
 ## Sobre
 
